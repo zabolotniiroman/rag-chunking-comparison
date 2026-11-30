@@ -2,7 +2,7 @@
 
 Дослідження того, як спосіб розбиття тексту на фрагменти (chunking) впливає на швидкість і якість відповідей RAG-системи. Усе працює локально, без хмарних API, на звичайному ноутбуці.
 
-![Архітектура](pictures/architecture_without_Streamlit.png.png)
+![Архітектура](pictures/architecture_without_Streamlit.png)
 
 ## Що зроблено
 
